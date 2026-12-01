@@ -17,6 +17,12 @@ data_projects/
 │   └── ...
 ```
 
+| Project | Description |
+|---------|-------------|
+| [zerodha_ml](zerodha_ml/) | Nifty 50 ML prediction — LSTM + Transformer models (Kite/Jupyter/black removed) |
+
+---
+
 ## Starting a New Project
 
 Run the following steps to scaffold a new data project. Replace `my-project` with your actual name (kebab-case).
