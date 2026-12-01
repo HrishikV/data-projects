@@ -19,7 +19,7 @@ data_projects/
 
 | Project | Description |
 |---------|-------------|
-| [zerodha_ml](zerodha_ml/) | Nifty 50 ML prediction — LSTM + Transformer models (Kite/Jupyter/black removed) |
+| [zerodha_ml](zerodha_ml/) / [GH ↗](https://github.com/HrishikV/zerodha-ml) | Nifty 50 ML prediction — LSTM + Transformer models (Kite/Jupyter/black removed) |
 
 ---
 
