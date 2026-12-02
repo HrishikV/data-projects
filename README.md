@@ -19,7 +19,9 @@ data_projects/
 
 | Project | Description |
 |---------|-------------|
-| [zerodha_ml ↗](https://github.com/HrishikV/zerodha-ml) | Nifty 50 ML prediction — LSTM + Transformer models (Kite/Jupyter/black removed) |
+| [zerodha_ml ↗](https://github.com/HrishikV/zerodha-ml) | Nifty 50 pipeline: Kite ingestion, OHLCV loader, LSTM/Transformer notebooks (checkpoints/model weights excluded) |
+| [nyc-taxi-lakehouse ↗](https://github.com/HrishikV/nyc-taxi-lakehouse) | CDC lakehouse: Postgres—Debezium—Redpanda—Iceberg/MinIO + dbt hot path + Soda DQ gates (portfolio DE flagship) |
+| [query-engine-shootout ↗](https://github.com/HrishikV/query-engine-shootout) | NYC Taxi benchmark: pandas vs DuckDB vs Spark with shared timing methodology — the writeup is the artifact |
 
 ---
 

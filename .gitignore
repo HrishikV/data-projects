@@ -51,3 +51,9 @@ outputs/*.ipc
 # OS
 .DS_Store
 Thumbs.db
+
+# Independent sub-project repos (each has its own .git — excluded from parent by design)
+zerodha_ml/
+nyc-taxi-lakehouse/
+query-engine-shootout/
+.pi/
